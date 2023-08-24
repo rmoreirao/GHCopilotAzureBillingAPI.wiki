@@ -17,6 +17,20 @@
 > Check here the Prerequisites to Allow Access to the Azure Subscription: [Connecting an Azure subscription](https://docs.github.com/en/enterprise-cloud@latest/billing/managing-the-plan-for-your-github-account/connecting-an-azure-subscription#prerequisites)
 - Click on **Enable** button to enable "Metered billing via Azure" - with this, billing from GH Copilot will billing via the Azure Subscription
 
+## 3) Enabling GH Copilot for Business
+- From your **Organization Settings**, click on "Copilot"
+- Click on **Enable GitHub Copilot**
+- Select users you would like to onboard to GH Copilot
+> Suggestion is to select "Purchase for selected teams/users" to facilitate User Access management
+
+## 4) Onboard Users to GitHub Copilot using API
+- https://docs.github.com/en/rest/copilot/copilot-for-business?apiVersion=2022-11-28
+
+## 99) Other Recommendations
+
+- Enable Two-Factor authentication for your Organization on ***Authentication Security** tab from **Organization Settings**
+
+
 ## Reference Resources:
 - https://docs.github.com/en/enterprise-cloud@latest/billing/managing-the-plan-for-your-github-account/connecting-an-azure-subscription
 - https://learn.microsoft.com/en-us/azure/active-directory/manage-apps/grant-admin-consent?pivots=portal#prerequisites

@@ -27,7 +27,7 @@
 - https://docs.github.com/en/rest/copilot/copilot-for-business?apiVersion=2022-11-28
 
 ## 99) Other Recommendations
-
+- Manage Users via Teams
 - Enable Two-Factor authentication for your Organization on ***Authentication Security** tab from **Organization Settings**
 
 

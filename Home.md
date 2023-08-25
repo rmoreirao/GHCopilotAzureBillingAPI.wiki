@@ -24,7 +24,49 @@
 > Suggestion is to select "Purchase for selected teams/users" to facilitate User Access management
 
 ## 4) Onboard Users to GitHub Copilot using API
-- https://docs.github.com/en/rest/copilot/copilot-for-business?apiVersion=2022-11-28
+
+- Create a Team:
+> https://docs.github.com/en/rest/teams/teams?apiVersion=2022-11-28#create-a-team
+```
+	curl -L \
+	  -X POST \
+	  -H "Accept: application/vnd.github+json" \
+	  -H "Authorization: Bearer <Token>" \
+	  -H "X-GitHub-Api-Version: 2022-11-28" \
+	  https://api.github.com/orgs/rmoreiraoorg/teams \
+	  -d '{"name":"Justice League","description":"A great team","permission":"push","notification_setting":"notifications_enabled","privacy":"closed"}'
+
+	// Receive the ID of the Team in the Response:	
+		{
+			"name": "Justice League",
+			"id": 8492943,
+			...
+		}
+```
+- Add the Team to the CfB subscription for an Organization
+> https://docs.github.com/en/rest/copilot/copilot-for-business?apiVersion=2022-11-28#add-teams-to-the-copilot-for-business-subscription-for-an-organization
+```
+	curl -L \
+	  -X POST \
+	  -H "Accept: application/vnd.github+json" \
+	  -H "Authorization: Bearer <Token>" \
+	  -H "X-GitHub-Api-Version: 2022-11-28" \
+	  https://api.github.com/orgs/rmoreiraoorg/copilot/billing/selected_teams \
+	  -d '{"selected_teams":["Justice League"]}'
+```
+- Invite User to Join Organization and Team
+> https://docs.github.com/en/rest/orgs/members?apiVersion=2022-11-28#create-an-organization-invitation
+```
+	curl -L \
+	  -X POST \
+	  -H "Accept: application/vnd.github+json" \
+	  -H "Authorization: Bearer <Token>" \
+	  -H "X-GitHub-Api-Version: 2022-11-28" \
+	  https://api.github.com/orgs/rmoreiraoorg/invitations \
+	  -d '{"email":"rmoreirao@microsoft.com","role":"direct_member","team_ids":[138203066]}'
+```
+- Check that the Team is correctly added for GitHub Copilot
+<img width="656" alt="image" src="https://github.com/rmoreirao/GHCopilotAzureBillingAPI/assets/22824536/93ff0b65-f257-4587-a2f8-04f166b3eb9b">
 
 ## 99) Other Recommendations
 - Manage Access Management by creating Teams and assigning the developers to the Teams.

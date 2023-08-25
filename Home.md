@@ -8,7 +8,8 @@
 - Click on your user Profile, and **Your Organizations**
 - Click on **New Organization**
 ![image](https://github.com/rmoreirao/GHCopilotAzureBillingAPI/assets/22824536/19284109-e804-455e-8f16-01be98ab20d0)
-- Setup your Organization with your desired plan - check here the difference between the plans: [Github Plans](https://github.com/organizations/plan) 
+- Setup your Organization with your desired plan - use Free as default option
+> Check here the difference between the plans: [Github Plans](https://github.com/organizations/plan) 
 
 ## 2) Linking billing of your Organization with an Azure Subscription
 - Go to your **Organization Settings**

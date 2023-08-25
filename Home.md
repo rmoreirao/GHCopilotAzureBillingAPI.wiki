@@ -72,6 +72,7 @@
 ## 99) Other Recommendations
 - Manage Access Management by creating Teams and assigning the developers to the Teams.
 - Enable Two-Factor authentication for your Organization on ***Authentication Security** tab from **Organization Settings**
+- Also take into consideration the scenarios where people are leaving the organization or moving to a different team
 
 
 ## Reference Resources:

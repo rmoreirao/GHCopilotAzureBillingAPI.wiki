@@ -74,6 +74,7 @@
 - Enable Two-Factor authentication for your Organization on ***Authentication Security** tab from **Organization Settings**
 - Also take into consideration the scenarios where people are leaving the organization or moving to a different team
 > The best solution for this is to connect your GitHub Organization with your Idp (ex.: Azure AD) - you need GHE for that.
+> If you are not using GHE, you can still automate it by integration your Idp (ex.: Azure AD) with Github APIs via workflows
 
 ## Reference Resources:
 - https://docs.github.com/en/enterprise-cloud@latest/billing/managing-the-plan-for-your-github-account/connecting-an-azure-subscription

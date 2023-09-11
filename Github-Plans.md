@@ -1,6 +1,6 @@
 # Different Github Plans
 
-[Gith](https://github.com/organizations/plan)
+[Github Plans ](https://github.com/organizations/plan)
 
 
 

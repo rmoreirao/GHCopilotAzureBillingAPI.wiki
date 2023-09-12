@@ -1,5 +1,8 @@
 # Setting Up GH Copilot with Organization linked to Azure Subscription for Billing and User Management via API
 
+## Resources
+- This is a link for the official documentation on setting up GH Copilot for Business: [Enabling and setting up GitHub Copilot for Business](https://docs.github.com/en/enterprise-cloud@latest/copilot/managing-copilot-for-business/enabling-and-setting-up-github-copilot-for-business)
+
 ## 0) Prerequisites
 - A valid Github user
 - Check here Prerequisites for Linking Organization to Azure Subscription - mainly special access to Azure AD: [Connecting an Azure subscription](https://docs.github.com/en/enterprise-cloud@latest/billing/managing-the-plan-for-your-github-account/connecting-an-azure-subscription#prerequisites)
